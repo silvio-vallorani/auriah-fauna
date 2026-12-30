@@ -28,16 +28,29 @@
       }
     },
     {
+      "board": "auriah-n8",
+      "version": "0.2.3",
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/fw-v0.2.3/fauna-n8-0.2.3.bin",
+      "size": 1247989,
+      "sha256": "5123881762cd57d03e5a143a1471eb2c9153a25893ba7a3fd9cd45a89d49c0db",
+      "min_app": "0.1.0",
+      "rollout": 0,
+      "notes": {
+        "it": "L'aggiornamento non si avvia durante la riproduzione.",
+        "en": "Updates no longer start while a sound is playing."
+      }
+    },
+    {
       "board": "evk-n4",
-      "version": "0.2.2",
-      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/fw-v0.2.2/fauna-evk-n4-0.2.2.bin",
-      "size": 1248754,
-      "sha256": "90adb3935c0b890d1c8d81bacd9e93c6ef621d4e99d1729322518dc57a4c18a7",
+      "version": "0.2.3",
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/fw-v0.2.3/fauna-evk-n4-0.2.3.bin",
+      "size": 1248786,
+      "sha256": "81ed6a0b1efc8f4965a1366646a4f4831f03ccd4bf40f9e10e2ce46d09686e39",
       "min_app": "0.1.0",
       "rollout": 100,
       "notes": {
-        "it": "Informazioni sulla qualità del Wi-Fi per l'assistenza.",
-        "en": "Wi-Fi quality information for support."
+        "it": "L'aggiornamento non si avvia durante la riproduzione.",
+        "en": "Updates no longer start while a sound is playing."
       }
     }
   ],
