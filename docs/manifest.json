@@ -57,16 +57,16 @@
   "app": [
     {
       "platform": "android",
-      "version": "0.1.1",
-      "build": 2,
-      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/app-v0.1.1/auriah-fauna-0.1.1.apk",
+      "version": "0.1.2",
+      "build": 3,
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/app-v0.1.2/auriah-fauna-0.1.2.apk",
       "size": 36942183,
-      "sha256": "6c2531eb657db1df12d6026b9cac017c9695017677eb7e0113f3d91878fe1d72",
+      "sha256": "9d6c07a12f46128448ebb1a530c1df74f2665e3e25452d6fcf516f27aaf41d5e",
       "min_supported": "0.1.0",
       "rollout": 100,
       "notes": {
-        "it": "Le installazioni via Wi-Fi riprendono da sole dopo un'interruzione. App più leggera.",
-        "en": "Installs over Wi-Fi resume by themselves after an interruption. Smaller app."
+        "it": "Se il dispositivo sta riproducendo un suono, l'app chiede di fermarlo prima di aggiornare il firmware. Installazioni e aggiornamenti riprovano se il Wi-Fi è debole.",
+        "en": "If the device is playing a sound, the app asks you to stop it before updating the firmware. Installs and updates retry when Wi-Fi is weak."
       }
     }
   ],
