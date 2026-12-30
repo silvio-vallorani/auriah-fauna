@@ -31,16 +31,16 @@
   "app": [
     {
       "platform": "android",
-      "version": "0.1.0",
-      "build": 1,
-      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/app-v0.1.0/auriah-fauna-0.1.0.apk",
-      "size": 56647373,
-      "sha256": "fe81b33734263b6d1140855e41be2f4dc927cc6e02831c1de08e4bc3787d4852",
+      "version": "0.1.1",
+      "build": 2,
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/app-v0.1.1/auriah-fauna-0.1.1.apk",
+      "size": 36942183,
+      "sha256": "6c2531eb657db1df12d6026b9cac017c9695017677eb7e0113f3d91878fe1d72",
       "min_supported": "0.1.0",
       "rollout": 100,
       "notes": {
-        "it": "Prima versione di prova.",
-        "en": "First test version."
+        "it": "Le installazioni via Wi-Fi riprendono da sole dopo un'interruzione. App più leggera.",
+        "en": "Installs over Wi-Fi resume by themselves after an interruption. Smaller app."
       }
     }
   ],
