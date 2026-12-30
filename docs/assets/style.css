@@ -19,7 +19,7 @@ p{margin:0;max-width:62ch}a{color:var(--link)}
 .lead{padding-block:clamp(24px,5vw,72px) 260px}
 .lead p{font-size:20px;margin-top:18px;max-width:36ch}
 .lead .state{font-size:17px;font-weight:600}
-.dev{display:block;width:100%;max-width:350px;margin:0 auto -70px}
+.dev{display:block;width:100%;max-width:350px;margin:0 auto 28px}
 section{padding-block:clamp(44px,6vw,80px)}
 .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:28px}
 .cols p,.pair p{margin-top:8px;color:var(--soft)}
