@@ -1,6 +1,33 @@
 {
   "schema": 1,
-  "firmware": [],
+  "firmware": [
+    {
+      "board": "auriah-n8",
+      "version": "0.2.0",
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/fw-v0.2.0/auriah-auriah-n8-0.2.0.bin",
+      "size": 1247893,
+      "sha256": "6dfd87c785c39f27593564b3fd75e2e9be4101dbce46bf779616353c8a4c0d33",
+      "min_app": "0.1.0",
+      "rollout": 0,
+      "notes": {
+        "it": "Quattro pacchetti, sblocco con codice e aggiornamento via Wi-Fi.",
+        "en": "Four packs, unlock codes and updates over Wi-Fi."
+      }
+    },
+    {
+      "board": "evk-n4",
+      "version": "0.2.0",
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/fw-v0.2.0/auriah-evk-n4-0.2.0.bin",
+      "size": 1247874,
+      "sha256": "dc5b37e5ec883969c8d8408ecbe8543b558f3128901f1350d99ef46e749560b5",
+      "min_app": "0.1.0",
+      "rollout": 0,
+      "notes": {
+        "it": "Quattro pacchetti, sblocco con codice e aggiornamento via Wi-Fi.",
+        "en": "Four packs, unlock codes and updates over Wi-Fi."
+      }
+    }
+  ],
   "app": [],
   "packs": [
     {
