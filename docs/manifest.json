@@ -15,16 +15,29 @@
       }
     },
     {
-      "board": "evk-n4",
-      "version": "0.2.0",
-      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/fw-v0.2.0/auriah-evk-n4-0.2.0.bin",
-      "size": 1247874,
-      "sha256": "dc5b37e5ec883969c8d8408ecbe8543b558f3128901f1350d99ef46e749560b5",
+      "board": "auriah-n8",
+      "version": "0.2.2",
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/fw-v0.2.2/fauna-n8-0.2.2.bin",
+      "size": 1247957,
+      "sha256": "91571f0e86e12551de4aeaab3c09e5438f8a61ed2c1d6c56234085508d7d44a7",
       "min_app": "0.1.0",
       "rollout": 0,
       "notes": {
-        "it": "Quattro pacchetti, sblocco con codice e aggiornamento via Wi-Fi.",
-        "en": "Four packs, unlock codes and updates over Wi-Fi."
+        "it": "Informazioni sulla qualità del Wi-Fi per l'assistenza.",
+        "en": "Wi-Fi quality information for support."
+      }
+    },
+    {
+      "board": "evk-n4",
+      "version": "0.2.2",
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/fw-v0.2.2/fauna-evk-n4-0.2.2.bin",
+      "size": 1248754,
+      "sha256": "90adb3935c0b890d1c8d81bacd9e93c6ef621d4e99d1729322518dc57a4c18a7",
+      "min_app": "0.1.0",
+      "rollout": 100,
+      "notes": {
+        "it": "Informazioni sulla qualità del Wi-Fi per l'assistenza.",
+        "en": "Wi-Fi quality information for support."
       }
     }
   ],
