@@ -2,5 +2,1976 @@
   "schema": 1,
   "firmware": [],
   "app": [],
-  "packs": []
+  "packs": [
+    {
+      "number": 1,
+      "version": 1,
+      "locked": false,
+      "name": {
+        "it": "Demo 1",
+        "en": "Demo 1"
+      },
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/pack-001-v1/001-v1.bwp",
+      "size": 179136,
+      "sha256": "e32a5fbe9d7f27e72047e97f1ead4e8fac998eaf0edd300153dcc8b55a8d6956",
+      "pack_id": "83604884216c405e9eb613f1f07ad711",
+      "min_firmware": "0.2.0",
+      "rollout": 100,
+      "sounds": [
+        {
+          "name": {
+            "it": "Bip 300 Hz",
+            "en": "Beep 300 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/01.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 337 Hz",
+            "en": "Beep 337 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/02.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 378 Hz",
+            "en": "Beep 378 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/03.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 424 Hz",
+            "en": "Beep 424 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/04.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 476 Hz",
+            "en": "Beep 476 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/05.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 535 Hz",
+            "en": "Beep 535 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/06.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 600 Hz",
+            "en": "Beep 600 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/07.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 673 Hz",
+            "en": "Beep 673 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/08.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 756 Hz",
+            "en": "Beep 756 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/09.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 849 Hz",
+            "en": "Beep 849 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/10.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 952 Hz",
+            "en": "Beep 952 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/11.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1069 Hz",
+            "en": "Beep 1069 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/12.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1200 Hz",
+            "en": "Beep 1200 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/13.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1347 Hz",
+            "en": "Beep 1347 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/14.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1512 Hz",
+            "en": "Beep 1512 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/15.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1697 Hz",
+            "en": "Beep 1697 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/16.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1905 Hz",
+            "en": "Beep 1905 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/17.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2138 Hz",
+            "en": "Beep 2138 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/18.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2400 Hz",
+            "en": "Beep 2400 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/19.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2694 Hz",
+            "en": "Beep 2694 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/001/1/20.mp3"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "version": 1,
+      "locked": false,
+      "name": {
+        "it": "Demo 2",
+        "en": "Demo 2"
+      },
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/pack-002-v1/002-v1.bwp",
+      "size": 179136,
+      "sha256": "9454da4349f4600b74ff40bac59b469475e6ad66266b224a57f4a0ef3ae05dcb",
+      "pack_id": "770297a2b07740ab8b36afc7eb3b46f1",
+      "min_firmware": "0.2.0",
+      "rollout": 100,
+      "sounds": [
+        {
+          "name": {
+            "it": "Bip 300 Hz",
+            "en": "Beep 300 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/01.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 337 Hz",
+            "en": "Beep 337 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/02.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 378 Hz",
+            "en": "Beep 378 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/03.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 424 Hz",
+            "en": "Beep 424 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/04.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 476 Hz",
+            "en": "Beep 476 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/05.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 535 Hz",
+            "en": "Beep 535 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/06.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 600 Hz",
+            "en": "Beep 600 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/07.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 673 Hz",
+            "en": "Beep 673 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/08.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 756 Hz",
+            "en": "Beep 756 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/09.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 849 Hz",
+            "en": "Beep 849 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/10.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 952 Hz",
+            "en": "Beep 952 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/11.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1069 Hz",
+            "en": "Beep 1069 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/12.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1200 Hz",
+            "en": "Beep 1200 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/13.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1347 Hz",
+            "en": "Beep 1347 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/14.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1512 Hz",
+            "en": "Beep 1512 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/15.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1697 Hz",
+            "en": "Beep 1697 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/16.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1905 Hz",
+            "en": "Beep 1905 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/17.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2138 Hz",
+            "en": "Beep 2138 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/18.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2400 Hz",
+            "en": "Beep 2400 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/19.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2694 Hz",
+            "en": "Beep 2694 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/002/1/20.mp3"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "version": 1,
+      "locked": false,
+      "name": {
+        "it": "Demo 3",
+        "en": "Demo 3"
+      },
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/pack-003-v1/003-v1.bwp",
+      "size": 179136,
+      "sha256": "23e875b6d8f2c323683c178b6bc3e7ca6171c54785d4094d1e4c644e6a3e500b",
+      "pack_id": "763b4f51f7354685a175c7024a91ddb5",
+      "min_firmware": "0.2.0",
+      "rollout": 100,
+      "sounds": [
+        {
+          "name": {
+            "it": "Bip 300 Hz",
+            "en": "Beep 300 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/01.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 337 Hz",
+            "en": "Beep 337 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/02.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 378 Hz",
+            "en": "Beep 378 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/03.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 424 Hz",
+            "en": "Beep 424 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/04.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 476 Hz",
+            "en": "Beep 476 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/05.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 535 Hz",
+            "en": "Beep 535 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/06.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 600 Hz",
+            "en": "Beep 600 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/07.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 673 Hz",
+            "en": "Beep 673 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/08.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 756 Hz",
+            "en": "Beep 756 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/09.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 849 Hz",
+            "en": "Beep 849 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/10.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 952 Hz",
+            "en": "Beep 952 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/11.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1069 Hz",
+            "en": "Beep 1069 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/12.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1200 Hz",
+            "en": "Beep 1200 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/13.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1347 Hz",
+            "en": "Beep 1347 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/14.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1512 Hz",
+            "en": "Beep 1512 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/15.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1697 Hz",
+            "en": "Beep 1697 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/16.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1905 Hz",
+            "en": "Beep 1905 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/17.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2138 Hz",
+            "en": "Beep 2138 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/18.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2400 Hz",
+            "en": "Beep 2400 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/19.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2694 Hz",
+            "en": "Beep 2694 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/003/1/20.mp3"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "version": 1,
+      "locked": false,
+      "name": {
+        "it": "Demo 4",
+        "en": "Demo 4"
+      },
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/pack-004-v1/004-v1.bwp",
+      "size": 179136,
+      "sha256": "f5582379538685ac34609b16418ab6a7f63985c9342a4bbe8ec7ee1fbac90bd4",
+      "pack_id": "6af8a2637e224a5f9f5c6249bf18f3ee",
+      "min_firmware": "0.2.0",
+      "rollout": 100,
+      "sounds": [
+        {
+          "name": {
+            "it": "Bip 300 Hz",
+            "en": "Beep 300 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/01.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 337 Hz",
+            "en": "Beep 337 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/02.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 378 Hz",
+            "en": "Beep 378 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/03.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 424 Hz",
+            "en": "Beep 424 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/04.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 476 Hz",
+            "en": "Beep 476 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/05.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 535 Hz",
+            "en": "Beep 535 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/06.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 600 Hz",
+            "en": "Beep 600 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/07.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 673 Hz",
+            "en": "Beep 673 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/08.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 756 Hz",
+            "en": "Beep 756 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/09.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 849 Hz",
+            "en": "Beep 849 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/10.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 952 Hz",
+            "en": "Beep 952 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/11.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1069 Hz",
+            "en": "Beep 1069 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/12.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1200 Hz",
+            "en": "Beep 1200 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/13.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1347 Hz",
+            "en": "Beep 1347 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/14.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1512 Hz",
+            "en": "Beep 1512 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/15.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1697 Hz",
+            "en": "Beep 1697 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/16.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1905 Hz",
+            "en": "Beep 1905 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/17.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2138 Hz",
+            "en": "Beep 2138 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/18.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2400 Hz",
+            "en": "Beep 2400 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/19.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2694 Hz",
+            "en": "Beep 2694 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/004/1/20.mp3"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "version": 1,
+      "locked": false,
+      "name": {
+        "it": "Demo 5",
+        "en": "Demo 5"
+      },
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/pack-005-v1/005-v1.bwp",
+      "size": 179136,
+      "sha256": "62d47b9b56a261bea5a1f1774067acf533a7397706056d21e2b6dc4d26060741",
+      "pack_id": "ef23e87b0ea34d78be2cf62e8fab73a4",
+      "min_firmware": "0.2.0",
+      "rollout": 100,
+      "sounds": [
+        {
+          "name": {
+            "it": "Bip 300 Hz",
+            "en": "Beep 300 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/01.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 337 Hz",
+            "en": "Beep 337 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/02.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 378 Hz",
+            "en": "Beep 378 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/03.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 424 Hz",
+            "en": "Beep 424 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/04.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 476 Hz",
+            "en": "Beep 476 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/05.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 535 Hz",
+            "en": "Beep 535 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/06.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 600 Hz",
+            "en": "Beep 600 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/07.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 673 Hz",
+            "en": "Beep 673 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/08.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 756 Hz",
+            "en": "Beep 756 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/09.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 849 Hz",
+            "en": "Beep 849 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/10.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 952 Hz",
+            "en": "Beep 952 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/11.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1069 Hz",
+            "en": "Beep 1069 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/12.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1200 Hz",
+            "en": "Beep 1200 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/13.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1347 Hz",
+            "en": "Beep 1347 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/14.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1512 Hz",
+            "en": "Beep 1512 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/15.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1697 Hz",
+            "en": "Beep 1697 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/16.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1905 Hz",
+            "en": "Beep 1905 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/17.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2138 Hz",
+            "en": "Beep 2138 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/18.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2400 Hz",
+            "en": "Beep 2400 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/19.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2694 Hz",
+            "en": "Beep 2694 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/005/1/20.mp3"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "version": 1,
+      "locked": true,
+      "name": {
+        "it": "Bloccato 1",
+        "en": "Locked 1"
+      },
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/pack-006-v1/006-v1.bwp",
+      "size": 179136,
+      "sha256": "4bc9202e6da921c96c21b4e50b2e4b636a7ee8642d983030e27d7e6b23da4d49",
+      "pack_id": "bdc76e75b9f142f584e8dc00122c2817",
+      "min_firmware": "0.2.0",
+      "rollout": 100,
+      "sounds": [
+        {
+          "name": {
+            "it": "Bip 300 Hz",
+            "en": "Beep 300 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/01.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 337 Hz",
+            "en": "Beep 337 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/02.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 378 Hz",
+            "en": "Beep 378 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/03.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 424 Hz",
+            "en": "Beep 424 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/04.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 476 Hz",
+            "en": "Beep 476 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/05.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 535 Hz",
+            "en": "Beep 535 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/06.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 600 Hz",
+            "en": "Beep 600 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/07.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 673 Hz",
+            "en": "Beep 673 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/08.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 756 Hz",
+            "en": "Beep 756 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/09.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 849 Hz",
+            "en": "Beep 849 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/10.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 952 Hz",
+            "en": "Beep 952 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/11.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1069 Hz",
+            "en": "Beep 1069 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/12.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1200 Hz",
+            "en": "Beep 1200 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/13.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1347 Hz",
+            "en": "Beep 1347 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/14.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1512 Hz",
+            "en": "Beep 1512 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/15.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1697 Hz",
+            "en": "Beep 1697 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/16.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1905 Hz",
+            "en": "Beep 1905 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/17.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2138 Hz",
+            "en": "Beep 2138 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/18.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2400 Hz",
+            "en": "Beep 2400 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/19.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2694 Hz",
+            "en": "Beep 2694 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/006/1/20.mp3"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "version": 1,
+      "locked": true,
+      "name": {
+        "it": "Bloccato 2",
+        "en": "Locked 2"
+      },
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/pack-007-v1/007-v1.bwp",
+      "size": 179136,
+      "sha256": "2a457489edbcc190fecc4e09ea972c006aad228b0bde69fd66866d67c653b23e",
+      "pack_id": "f2d30e3447f643598879e86b105945ef",
+      "min_firmware": "0.2.0",
+      "rollout": 100,
+      "sounds": [
+        {
+          "name": {
+            "it": "Bip 300 Hz",
+            "en": "Beep 300 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/01.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 337 Hz",
+            "en": "Beep 337 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/02.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 378 Hz",
+            "en": "Beep 378 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/03.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 424 Hz",
+            "en": "Beep 424 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/04.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 476 Hz",
+            "en": "Beep 476 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/05.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 535 Hz",
+            "en": "Beep 535 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/06.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 600 Hz",
+            "en": "Beep 600 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/07.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 673 Hz",
+            "en": "Beep 673 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/08.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 756 Hz",
+            "en": "Beep 756 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/09.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 849 Hz",
+            "en": "Beep 849 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/10.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 952 Hz",
+            "en": "Beep 952 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/11.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1069 Hz",
+            "en": "Beep 1069 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/12.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1200 Hz",
+            "en": "Beep 1200 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/13.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1347 Hz",
+            "en": "Beep 1347 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/14.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1512 Hz",
+            "en": "Beep 1512 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/15.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1697 Hz",
+            "en": "Beep 1697 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/16.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1905 Hz",
+            "en": "Beep 1905 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/17.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2138 Hz",
+            "en": "Beep 2138 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/18.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2400 Hz",
+            "en": "Beep 2400 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/19.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2694 Hz",
+            "en": "Beep 2694 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/007/1/20.mp3"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "version": 1,
+      "locked": true,
+      "name": {
+        "it": "Bloccato 3",
+        "en": "Locked 3"
+      },
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/pack-008-v1/008-v1.bwp",
+      "size": 179136,
+      "sha256": "0652b74378302b8778f4252a0876f683e11ca19b3d492bb84c7b6ee67480be1a",
+      "pack_id": "9cba071f1ff74d94a8e2c20974d5a1f1",
+      "min_firmware": "0.2.0",
+      "rollout": 100,
+      "sounds": [
+        {
+          "name": {
+            "it": "Bip 300 Hz",
+            "en": "Beep 300 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/01.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 337 Hz",
+            "en": "Beep 337 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/02.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 378 Hz",
+            "en": "Beep 378 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/03.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 424 Hz",
+            "en": "Beep 424 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/04.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 476 Hz",
+            "en": "Beep 476 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/05.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 535 Hz",
+            "en": "Beep 535 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/06.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 600 Hz",
+            "en": "Beep 600 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/07.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 673 Hz",
+            "en": "Beep 673 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/08.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 756 Hz",
+            "en": "Beep 756 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/09.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 849 Hz",
+            "en": "Beep 849 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/10.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 952 Hz",
+            "en": "Beep 952 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/11.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1069 Hz",
+            "en": "Beep 1069 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/12.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1200 Hz",
+            "en": "Beep 1200 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/13.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1347 Hz",
+            "en": "Beep 1347 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/14.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1512 Hz",
+            "en": "Beep 1512 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/15.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1697 Hz",
+            "en": "Beep 1697 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/16.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1905 Hz",
+            "en": "Beep 1905 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/17.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2138 Hz",
+            "en": "Beep 2138 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/18.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2400 Hz",
+            "en": "Beep 2400 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/19.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2694 Hz",
+            "en": "Beep 2694 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/008/1/20.mp3"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "version": 1,
+      "locked": true,
+      "name": {
+        "it": "Bloccato 4",
+        "en": "Locked 4"
+      },
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/pack-009-v1/009-v1.bwp",
+      "size": 179136,
+      "sha256": "3d90be373f78f1ad773b9778b2cf75dce12c6df0a73153038406e6b3445280a0",
+      "pack_id": "702c9d0981374e5d9da430a110cf7de0",
+      "min_firmware": "0.2.0",
+      "rollout": 100,
+      "sounds": [
+        {
+          "name": {
+            "it": "Bip 300 Hz",
+            "en": "Beep 300 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/01.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 337 Hz",
+            "en": "Beep 337 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/02.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 378 Hz",
+            "en": "Beep 378 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/03.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 424 Hz",
+            "en": "Beep 424 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/04.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 476 Hz",
+            "en": "Beep 476 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/05.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 535 Hz",
+            "en": "Beep 535 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/06.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 600 Hz",
+            "en": "Beep 600 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/07.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 673 Hz",
+            "en": "Beep 673 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/08.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 756 Hz",
+            "en": "Beep 756 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/09.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 849 Hz",
+            "en": "Beep 849 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/10.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 952 Hz",
+            "en": "Beep 952 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/11.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1069 Hz",
+            "en": "Beep 1069 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/12.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1200 Hz",
+            "en": "Beep 1200 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/13.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1347 Hz",
+            "en": "Beep 1347 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/14.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1512 Hz",
+            "en": "Beep 1512 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/15.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1697 Hz",
+            "en": "Beep 1697 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/16.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1905 Hz",
+            "en": "Beep 1905 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/17.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2138 Hz",
+            "en": "Beep 2138 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/18.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2400 Hz",
+            "en": "Beep 2400 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/19.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2694 Hz",
+            "en": "Beep 2694 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/009/1/20.mp3"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "version": 1,
+      "locked": true,
+      "name": {
+        "it": "Bloccato 5",
+        "en": "Locked 5"
+      },
+      "url": "https://github.com/silvio-vallorani/auriah-fauna/releases/download/pack-010-v1/010-v1.bwp",
+      "size": 179136,
+      "sha256": "6e3c5df6da3ea734e0d7c20979ff858dfe3707e10abf57b52935bcc0ccdc55c1",
+      "pack_id": "3f0b2f80ef71448a85da5285de293448",
+      "min_firmware": "0.2.0",
+      "rollout": 100,
+      "sounds": [
+        {
+          "name": {
+            "it": "Bip 300 Hz",
+            "en": "Beep 300 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/01.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 337 Hz",
+            "en": "Beep 337 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/02.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 378 Hz",
+            "en": "Beep 378 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/03.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 424 Hz",
+            "en": "Beep 424 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/04.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 476 Hz",
+            "en": "Beep 476 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/05.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 535 Hz",
+            "en": "Beep 535 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/06.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 600 Hz",
+            "en": "Beep 600 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/07.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 673 Hz",
+            "en": "Beep 673 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/08.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 756 Hz",
+            "en": "Beep 756 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/09.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 849 Hz",
+            "en": "Beep 849 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/10.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 952 Hz",
+            "en": "Beep 952 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/11.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1069 Hz",
+            "en": "Beep 1069 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/12.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1200 Hz",
+            "en": "Beep 1200 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/13.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1347 Hz",
+            "en": "Beep 1347 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/14.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1512 Hz",
+            "en": "Beep 1512 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/15.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1697 Hz",
+            "en": "Beep 1697 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/16.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 1905 Hz",
+            "en": "Beep 1905 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/17.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2138 Hz",
+            "en": "Beep 2138 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/18.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2400 Hz",
+            "en": "Beep 2400 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/19.mp3"
+        },
+        {
+          "name": {
+            "it": "Bip 2694 Hz",
+            "en": "Beep 2694 Hz"
+          },
+          "scientific": "",
+          "duration_ms": 2000,
+          "preview": "https://silvio-vallorani.github.io/auriah-fauna/previews/010/1/20.mp3"
+        }
+      ]
+    }
+  ]
 }
